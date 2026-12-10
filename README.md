@@ -4,14 +4,14 @@
 
 <br>
 
-[![Live site](https://img.shields.io/website?url=https%3A%2F%2Fthedalycreative.github.io%2Fsam-carmody-resume%2F&label=live%20site&up_message=online&style=for-the-badge&color=991b1b)](https://thedalycreative.github.io/sam-carmody-resume/)
+[![Live site](https://img.shields.io/website?url=https%3A%2F%2Fthedalycreative.github.io%2Fsam-carmody-resume%2F&label=live%20site&up_message=online&style=for-the-badge&color=15803d)](https://thedalycreative.github.io/sam-carmody-resume/)
 [![GitHub Pages](https://img.shields.io/github/deployments/thedalycreative/sam-carmody-resume/github-pages?label=pages&style=for-the-badge&logo=github)](https://github.com/thedalycreative/sam-carmody-resume/deployments)
-[![Last commit](https://img.shields.io/github/last-commit/thedalycreative/sam-carmody-resume?style=for-the-badge&color=dc2626)](https://github.com/thedalycreative/sam-carmody-resume/commits/main)
+[![Last commit](https://img.shields.io/github/last-commit/thedalycreative/sam-carmody-resume?style=for-the-badge&color=eab308)](https://github.com/thedalycreative/sam-carmody-resume/commits/main)
 
-![911 & 000](https://img.shields.io/badge/911%20%26%20000-call%20taking-991b1b?style=flat-square)
-![AEMD](https://img.shields.io/badge/Advanced-EMD-dc2626?style=flat-square)
-![Vancouver BC](https://img.shields.io/badge/based%20in-Vancouver%2C%20BC-2563eb?style=flat-square)
-![Australian citizen](https://img.shields.io/badge/Australian-citizen-0b1f3a?style=flat-square)
+![911 & 000](https://img.shields.io/badge/911%20%26%20000-call%20taking-15803d?style=flat-square)
+![AEMD](https://img.shields.io/badge/Advanced-EMD-eab308?style=flat-square)
+![Vancouver BC](https://img.shields.io/badge/based%20in-Vancouver%2C%20BC-16a34a?style=flat-square)
+![Australian citizen](https://img.shields.io/badge/Australian-citizen-0b2e22?style=flat-square)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![A4 PDF](https://img.shields.io/badge/PDF-A4%20print--ready-dc2626?style=flat-square&logo=adobeacrobatreader&logoColor=white)
