@@ -406,35 +406,26 @@ h2{border-bottom-color:#eab308}
 .cta.primary{color:#0b2e22 !important}
 .to-top{color:#0b2e22 !important}
 
-/* v5 — fixed cut-out portrait beside the header (screen only) */
+/* ---------- Sam: cut-out portrait fitted inside the header ---------- */
 .hero-figure{display:none}
 @media screen{
-  .hero-figure{display:block;position:fixed;z-index:8;pointer-events:none;
-    top:96px;height:340px;width:auto;left:calc(50% + 440px - 215px);
-    filter:drop-shadow(0 18px 28px rgba(11,46,34,.45));
-    -webkit-mask-image:linear-gradient(to bottom,#000 78%,transparent);mask-image:linear-gradient(to bottom,#000 78%,transparent);
-    transform-origin:top center;will-change:opacity,transform}
-  .hero-figure.gone{visibility:hidden}
-  /* keep the right of the header clear for the figure */
-  header.hero{padding-right:230px;min-height:330px}
+  header.hero{position:relative;padding-right:230px;min-height:340px}
   .hero-top{flex-direction:column;gap:14px}
-  .contact{text-align:left;display:flex;flex-wrap:wrap;gap:4px 16px}
-  .contact li{justify-content:flex-start}
   .stats{grid-template-columns:repeat(2,1fr)}
+  .hero-figure{display:block;position:absolute;z-index:1;pointer-events:none;
+    right:34px;bottom:0;height:calc(100% - 16px);max-height:420px;width:auto;
+    filter:drop-shadow(0 14px 22px rgba(0,0,0,.4));
+    -webkit-mask-image:linear-gradient(to bottom,#000 82%,transparent);mask-image:linear-gradient(to bottom,#000 82%,transparent);
+    transform-origin:bottom center;will-change:opacity,transform;
+    animation:figIn .7s ease-out backwards}
+  .hero-top,.stats{position:relative;z-index:2}
 }
-@media screen and (max-width:900px){
-  .hero-figure{top:auto;bottom:auto;top:110px;right:6px;left:auto;height:230px}
-  header.hero{padding-right:150px;min-height:0}
-}
+@keyframes figIn{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
 @media screen and (max-width:720px){
-  .hero-figure{top:100px;height:200px;right:0}
-  header.hero{padding-right:18px;padding-top:24px}
+  header.hero{padding-right:18px;min-height:0}
+  .hero-figure{right:6px;bottom:auto;top:18px;height:210px}
   .hero-id{padding-right:110px}
-  .stats{grid-template-columns:1fr 1fr}
+  .contact{padding-right:100px}
 }
+@media (prefers-reduced-motion:reduce){.hero-figure{animation:none}}
 @media print{.hero-figure{display:none !important}}
-
-/* Sam: full-length portrait needs a little more room */
-@media screen{.hero-figure{top:108px;height:360px}}
-@media screen and (max-width:900px){.hero-figure{top:118px;height:240px}}
-@media screen and (max-width:720px){.hero-figure{top:104px;height:200px}.contact{padding-right:100px}}
