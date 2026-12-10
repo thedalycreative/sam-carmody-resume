@@ -440,3 +440,18 @@ h2{border-bottom-color:#eab308}
 @media screen and (max-width:720px){header.hero{padding-right:18px}.hero-figure{right:8px;top:18px;height:250px}}
 @media screen{header.hero{display:flex;flex-direction:column}header.hero .stats{margin-top:auto;padding-top:18px}}
 @media screen and (min-width:901px){header.hero{min-height:430px}}
+
+/* ---------- Sam: larger portrait standing behind the content ---------- */
+@media screen{
+  header.hero{position:relative;z-index:1;overflow:visible}
+  header.hero .hero-top,header.hero .stats{position:relative;z-index:3}
+  .hero-figure{z-index:2;right:30px;top:24px;bottom:auto;height:640px;filter:drop-shadow(0 16px 24px rgba(0,0,0,.4))}
+  main{position:relative;z-index:4;background:#fff;box-shadow:0 -14px 30px rgba(11,46,34,.18)}
+}
+@media screen and (max-width:900px){.hero-figure{right:10px;top:22px;height:460px}}
+@media screen and (max-width:720px){.hero-figure{right:4px;top:16px;height:400px}}
+@media screen and (min-width:901px){.hero-figure{right:14px}}
+@media screen and (max-width:720px){.hero-figure{top:22px;height:320px;right:2px}}
+@media screen{header.hero .stat{background:#123f2c;border-color:rgba(255,255,255,.16)}}
+@media screen and (max-width:720px){.hero-figure{height:360px}}
+@media screen and (max-width:720px){.hero-figure{height:312px}}

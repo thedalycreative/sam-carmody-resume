@@ -56,7 +56,7 @@ window.addEventListener('beforeprint', () => document.querySelectorAll('.reveal'
   const update = () => {
     const p = Math.min(1, window.scrollY / Math.max(240, window.innerHeight * 0.4));
     fig.style.opacity = String(1 - p);
-    fig.style.transform = reduce ? 'none' : `translateY(${-p * 40}px)`;
+    fig.style.transform = reduce ? 'none' : `translateY(${p * 70}px)`; // sinks behind the content
   };
   window.addEventListener('scroll', update, { passive: true });
   update();
