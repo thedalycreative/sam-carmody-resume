@@ -492,3 +492,30 @@ header.hero .stat.stat-highlight b{color:#fde047}
 @media screen and (max-width:720px){header.hero{padding-bottom:64px}.travel-pill{-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}}
 @media print{.travel-pill{background:#f0fdf4;color:#14532d;border-color:#15803d;margin-top:6px}.travel-pill .icon{color:#15803d}
   .stat.stat-highlight{border:1.5px solid #eab308 !important}}
+
+/* ---------- Sam: slim stat strip (replaces boxy tiles) ---------- */
+header.hero .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:auto;padding-top:14px;
+  border-top:1px solid rgba(255,255,255,.16)}
+header.hero .stats .stat,header.hero .stats .stat.stat-highlight{background:none !important;border:0 !important;border-radius:0;box-shadow:none !important;
+  -webkit-backdrop-filter:none;backdrop-filter:none;padding:2px 14px;transform:none !important}
+header.hero .stats .stat:first-child{padding-left:0}
+header.hero .stats .stat+.stat{border-left:1px solid rgba(255,255,255,.18) !important}
+header.hero .stats .stat b{display:block;font-size:19pt;line-height:1.1;font-weight:800;letter-spacing:-.01em;color:#fff}
+header.hero .stats .stat.stat-highlight b{color:#fde047}
+header.hero .stats .stat span{display:block;margin-top:3px;font-size:8.4pt;line-height:1.35;color:rgba(255,255,255,.72)}
+header.hero .travel-pill{background:none;border:0;padding:0;margin:12px 0 0;border-radius:0;font-size:8.6pt;font-weight:600;color:#fde68a;
+  -webkit-backdrop-filter:none;backdrop-filter:none}
+@media screen and (max-width:720px){
+  header.hero .stats{grid-template-columns:1fr 1fr;row-gap:14px}
+  header.hero .stats .stat:nth-child(3){padding-left:0;border-left:0 !important}
+  header.hero .stats .stat b{font-size:18pt}
+  header.hero .stats .stat b,header.hero .stats .stat span,header.hero .travel-pill{text-shadow:0 1px 6px rgba(0,0,0,.7)}
+}
+@media print{
+  header.hero .stats{padding-top:8px}
+  header.hero .stats .stat b{font-size:14pt}
+  header.hero .stats .stat span{font-size:7.6pt}
+  header.hero .travel-pill{background:none !important;border:0 !important;color:#fde68a !important;margin-top:7px}
+  header.hero .travel-pill .icon{color:#facc15 !important}
+}
+@media screen and (min-width:721px){header.hero .stats .stat b{font-size:17pt;white-space:nowrap}header.hero .stats .stat{padding:2px 12px}}
