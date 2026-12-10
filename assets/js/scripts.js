@@ -47,3 +47,20 @@ document.addEventListener('DOMContentLoaded', () => {
 
 // Make sure everything is visible when printing
 window.addEventListener('beforeprint', () => document.querySelectorAll('.reveal').forEach(s => s.classList.add('in')));
+
+// Fixed portrait under the nav: fades and lifts away as you scroll down
+(() => {
+  const fig = document.querySelector('.hero-figure');
+  if (!fig) return;
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fadeOver = () => Math.max(220, window.innerHeight * 0.35);
+  const update = () => {
+    const p = Math.min(1, window.scrollY / fadeOver());
+    fig.style.opacity = String(1 - p);
+    fig.style.transform = reduce ? 'none' : `translateY(${-p * 60}px) scale(${1 - p * 0.06})`;
+    fig.classList.toggle('gone', p >= 1);
+  };
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
