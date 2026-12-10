@@ -429,3 +429,14 @@ h2{border-bottom-color:#eab308}
 }
 @media (prefers-reduced-motion:reduce){.hero-figure{animation:none}}
 @media print{.hero-figure{display:none !important}}
+
+/* full-length portrait: bigger, whole figure visible on load */
+@media screen{
+  header.hero{min-height:470px;padding-right:250px}
+  .hero-figure{right:40px;bottom:18px;height:calc(100% - 36px);max-height:none;
+    -webkit-mask-image:none;mask-image:none;filter:drop-shadow(0 16px 24px rgba(0,0,0,.45))}
+}
+@media screen and (max-width:900px){header.hero{min-height:0;padding-right:170px}.hero-figure{right:14px;height:300px;bottom:auto;top:22px}}
+@media screen and (max-width:720px){header.hero{padding-right:18px}.hero-figure{right:8px;top:18px;height:250px}}
+@media screen{header.hero{display:flex;flex-direction:column}header.hero .stats{margin-top:auto;padding-top:18px}}
+@media screen and (min-width:901px){header.hero{min-height:430px}}
