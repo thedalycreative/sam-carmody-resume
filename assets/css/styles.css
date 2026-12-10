@@ -481,3 +481,14 @@ h2{border-bottom-color:#eab308}
   header.hero .stat{background:rgba(14,52,36,.78);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
   header.hero h1,header.hero .tagline,header.hero .contact{text-shadow:0 1px 6px rgba(0,0,0,.55)}
 }
+
+/* ---------- Sam: highlighted "worked in 2 countries" tile + travel pill ---------- */
+header.hero .stat.stat-highlight{background:linear-gradient(135deg,rgba(250,204,21,.26),rgba(22,163,74,.22)),#123f2c;border:1.5px solid #facc15;box-shadow:0 0 0 3px rgba(250,204,21,.12)}
+header.hero .stat.stat-highlight b{color:#fde047}
+.travel-pill{position:relative;z-index:3;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;margin:10px 0 0;
+  padding:6px 14px;border-radius:999px;background:rgba(14,52,36,.85);border:1px solid rgba(253,224,71,.45);
+  color:#fef9c3;font-size:9pt;font-weight:600;letter-spacing:.01em}
+.travel-pill .icon{color:#facc15}
+@media screen and (max-width:720px){header.hero{padding-bottom:64px}.travel-pill{-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}}
+@media print{.travel-pill{background:#f0fdf4;color:#14532d;border-color:#15803d;margin-top:6px}.travel-pill .icon{color:#15803d}
+  .stat.stat-highlight{border:1.5px solid #eab308 !important}}
