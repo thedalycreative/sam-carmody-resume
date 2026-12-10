@@ -455,3 +455,16 @@ h2{border-bottom-color:#eab308}
 @media screen{header.hero .stat{background:#123f2c;border-color:rgba(255,255,255,.16)}}
 @media screen and (max-width:720px){.hero-figure{height:360px}}
 @media screen and (max-width:720px){.hero-figure{height:312px}}
+
+/* ---------- Sam: waist-up portrait sitting flush on the white content ---------- */
+@media screen{
+  .hero-figure{top:auto !important;bottom:0 !important;right:26px;height:calc(100% - 16px) !important;max-height:none;
+    -webkit-mask-image:none;mask-image:none;filter:drop-shadow(0 0 22px rgba(0,0,0,.35))}
+}
+@media screen and (max-width:900px){.hero-figure{right:8px;height:330px !important}}
+@media screen and (max-width:720px){
+  header.hero{padding-bottom:24px}
+  .hero-id,.contact{padding-right:0}
+  .hero-figure{position:relative !important;order:3;align-self:center;right:auto;bottom:auto !important;
+    height:320px !important;margin:18px 0 -24px}
+}
