@@ -468,3 +468,16 @@ h2{border-bottom-color:#eab308}
   .hero-figure{position:relative !important;order:3;align-self:center;right:auto;bottom:auto !important;
     height:320px !important;margin:18px 0 -24px}
 }
+
+/* ---------- Sam: mobile — portrait on the right, behind the text and tiles ---------- */
+@media screen and (max-width:720px){
+  .page{margin:14px 12px 24px;width:auto;border-radius:18px}
+  header.hero{padding:26px 20px 96px}
+  .hero-figure{position:absolute !important;order:0;align-self:auto;margin:0;
+    right:-6px !important;left:auto;bottom:0 !important;top:auto !important;
+    height:calc(100% - 90px) !important;max-height:560px;width:auto;
+    filter:drop-shadow(0 0 18px rgba(0,0,0,.35))}
+  header.hero .hero-top,header.hero .stats{position:relative;z-index:3}
+  header.hero .stat{background:rgba(14,52,36,.78);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+  header.hero h1,header.hero .tagline,header.hero .contact{text-shadow:0 1px 6px rgba(0,0,0,.55)}
+}
