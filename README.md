@@ -92,4 +92,4 @@ Or just double-click `index.html`.
 
 **Sam Carmody** · Vancouver, British Columbia, Canada · Australian citizen
 
-📞 +1 672 238 5555 · ✉️ [sam.m.carmody@gmail.com](mailto:sam.m.carmody@gmail.com) · 💼 [linkedin.com/in/samuel-carmody-a37189446](https://www.linkedin.com/in/samuel-carmody-a37189446/)
+📞 +1 672 238 5555 · ✉️ [sam.m.carmody@gmail.com](mailto:sam.m.carmody@gmail.com) · 💼 [linkedin.com/in/samcarmody](https://www.linkedin.com/in/samcarmody)
