@@ -11,6 +11,7 @@
 ![911 & 000](https://img.shields.io/badge/911%20%26%20000-call%20taking-15803d?style=flat-square)
 ![AEMD](https://img.shields.io/badge/Advanced-EMD-eab308?style=flat-square)
 ![Vancouver BC](https://img.shields.io/badge/based%20in-Vancouver%2C%20BC-16a34a?style=flat-square)
+![Commendations](https://img.shields.io/badge/St%20John%20WA-2%20commendations-eab308?style=flat-square)
 ![Australian citizen](https://img.shields.io/badge/Australian-citizen-0b2e22?style=flat-square)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -43,6 +44,7 @@ The online home of Sam Carmody's resume. Sam is an emergency communications and 
 
 - **One focused resume** for emergency communications, dispatch, operations and investigations roles.
 - **Clear format.** Profile, core competencies, reverse-chronological experience and referees on request.
+- **Commendations.** Two St John WA Certificates of Commendation (2022 and 2023), viewable full size.
 - **PDF and Word.** Download a print-ready PDF, or the Word file to tailor for a specific job.
 - **Print-ready.** *Download PDF* and *Print* buttons, with A4 print styles that keep sections together.
 - **Light and accessible.** Plain HTML, CSS and a little JavaScript. Semantic headings, good contrast, keyboard-friendly buttons.
@@ -90,4 +92,4 @@ Or just double-click `index.html`.
 
 **Sam Carmody** · Vancouver, British Columbia, Canada · Australian citizen
 
-📞 +1 672 238 5555 · ✉️ [sam.m.carmody@gmail.com](mailto:sam.m.carmody@gmail.com)
+📞 +1 672 238 5555 · ✉️ [sam.m.carmody@gmail.com](mailto:sam.m.carmody@gmail.com) · 💼 [linkedin.com/in/samuel-carmody-a37189446](https://www.linkedin.com/in/samuel-carmody-a37189446/)

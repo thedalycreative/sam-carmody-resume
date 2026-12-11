@@ -519,3 +519,19 @@ header.hero .travel-pill{background:none;border:0;padding:0;margin:12px 0 0;bord
   header.hero .travel-pill .icon{color:#facc15 !important}
 }
 @media screen and (min-width:721px){header.hero .stats .stat b{font-size:17pt;white-space:nowrap}header.hero .stats .stat{padding:2px 12px}}
+
+/* ---------- Sam: commendations ---------- */
+.commends{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.commend{display:flex;gap:14px;align-items:flex-start;padding:12px;border:1px solid #dcfce7;border-radius:12px;background:#f0fdf4;break-inside:avoid}
+.commend-thumb{flex:none;display:block;width:92px;border-radius:6px;overflow:hidden;box-shadow:0 4px 14px rgba(11,46,34,.18);transition:transform .2s}
+.commend-thumb:hover{transform:translateY(-2px) rotate(-1deg)}
+.commend-thumb img{display:block;width:100%;height:auto}
+.commend-org{display:flex;align-items:center;gap:6px;font-size:8pt;font-weight:600;color:#15803d;text-transform:uppercase;letter-spacing:.04em}
+.commend-org img{width:18px;height:18px;border-radius:50%}
+.commend-title{display:block;margin-top:4px;font-size:11pt;color:#0b2e22}
+.commend-meta{display:block;font-size:8.4pt;color:#4b5563;margin-top:1px}
+.commend p{margin:6px 0 0;font-size:8.9pt}
+.commend-view{display:inline-flex;align-items:center;gap:5px;margin-top:7px;font-size:8.4pt;font-weight:600;color:#15803d;text-decoration:none}
+.commend-view:hover{text-decoration:underline}
+@media (max-width:720px){.commends{grid-template-columns:1fr}}
+@media print{.commend{padding:8px;gap:10px}.commend-thumb{width:64px;box-shadow:none;border:1px solid #d1d5db}}
